@@ -27,7 +27,7 @@ Then fill in the angle brackets and give your agent this prompt:
 Read AGENTS.md, then edit index.html. Make this the site for <my studio: name, city, styles with beginner and improver times, the weekly timetable with teachers, teacher bios, passes and prices, trial offer, show date if any, address, hours, phone, email, how to book>. Replace the six styles, timetable cards, five teachers, four passes and contacts first. Motion is CSS scroll-driven animation plus the inline kit: keep the gate script, ids, data-8b attributes and listed classes; add no library. Never invent prices, times, bios or contacts.
 ```
 
-If you vibe code the site, treat this as a dance studio website template for Claude Code and Cursor: hand the agent index.html and AGENTS.md. Replace the thirteen timetable cards, the five teachers and the four passes first. The opening ring is built for eight portraits and the styles line-up for six photos, so keep those counts. Ask the owner for real times, prices, bios and the show date, and never invent them.
+If you vibe code the site, treat this as a dance studio website template for Claude Code and Cursor: hand the agent index.html and AGENTS.md. Replace the thirteen timetable cards, the five teachers and the four passes first. The opening ring is built for eight portraits and the styles line-up for six photos, so keep those counts. Ask the owner for real times, prices, bios and the show date, and never invent them. The nextjs folder also carries a [Tailwind landing page](https://8b.com/templates/tailwind/) edition in Next.js, where the palette and fonts have Tailwind names so new utility classes match.
 
 No agent? Click **[Use this template](https://github.com/new?template_name=dance-studio-website-template&template_owner=8bsite)**, edit `index.html` on GitHub and turn on **Settings > Pages**.
 
@@ -79,6 +79,15 @@ Choose this base for a class business with a free trial, a weekly grid and a tic
 
 - Replace what is marked `data-8b-placeholder` (social preview image, favicon, phone, email, form) and the invented demo facts; [AGENTS.md](AGENTS.md) lists them.
 - The form sends nothing yet: connect it to Formspree or Netlify Forms, or remove it.
+
+## Next.js version
+
+The same page as a Next.js 16 project (React 19, TypeScript, Tailwind CSS v4 set up, static export) is in [`nextjs/`](nextjs/), with its own README.md and AGENTS.md:
+
+```bash
+npx degit 8bsite/dance-studio-website-template/nextjs my-site
+cd my-site && npm install && npm run dev
+```
 
 ## Tech
 
